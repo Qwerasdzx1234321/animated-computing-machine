@@ -1,13 +1,36 @@
-<!doctype html>
-<html lang="en">
-  <head>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite App</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+    <title>Telegram Clicker</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app-container">
+        <div class="score-display">
+            <span id="score-value">0</span>
+            <img src="/coin.png" alt="Coin" class="coin-icon">
+        </div>
+
+        <div class="clicker-zone">
+            <button id="click-button" class="click-button">
+                <img src="/coin.png" alt="Click Me" class="main-coin">
+            </button>
+        </div>
+
+        <div class="upgrades-section">
+            <div class="upgrade-item">
+                <p>Улучшить клик (+<span id="click-power-display">1</span>)</p>
+                <button id="upgrade-click-button">Купить за <span id="upgrade-click-cost">10</span></button>
+            </div>
+            <div class="upgrade-item">
+                <p>Пассивный доход (+<span id="passive-income-display">0</span>/сек)</p>
+                <button id="upgrade-passive-button">Купить за <span id="upgrade-passive-cost">50</span></button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
 </html>
